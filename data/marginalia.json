@@ -1,0 +1,130 @@
+[
+  {
+    "id": "m-101",
+    "bookTitle": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "genre": "philosophy",
+    "page": 84,
+    "quote": "Pain and suffering are always inevitable for a large intelligence and a deep heart.",
+    "note": "Raskolnikov rationalizes moral transgression as an intellectual privilege before the act.",
+    "tags": [
+      "psychology",
+      "morality",
+      "guilt"
+    ],
+    "isFavorite": true,
+    "createdAt": "2026-10-12T14:20:00.000Z"
+  },
+  {
+    "id": "m-102",
+    "bookTitle": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "genre": "philosophy",
+    "page": 236,
+    "quote": "If God does not exist, everything is permitted.",
+    "note": "Ivan's central thesis in the Grand Inquisitor sequence; explores radical freedom vs moral order.",
+    "tags": [
+      "existentialism",
+      "ethics",
+      "theology"
+    ],
+    "isFavorite": true,
+    "createdAt": "2026-10-15T19:05:12.000Z"
+  },
+  {
+    "id": "m-103",
+    "bookTitle": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "genre": "absurdist",
+    "page": 19,
+    "quote": "Was he an animal, that music could move him so?",
+    "note": "Contrast between Gregor's physical alienation and his lingering sensitivity to beauty.",
+    "tags": [
+      "alienation",
+      "modernism",
+      "family"
+    ],
+    "isFavorite": false,
+    "createdAt": "2026-10-21T08:45:30.000Z"
+  },
+  {
+    "id": "m-104",
+    "bookTitle": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "genre": "mystery",
+    "page": 142,
+    "quote": "The impossible could not have happened, therefore the impossible must be possible in spite of appearances.",
+    "note": "Poirot strips away red herrings by focusing purely on psychological consistency.",
+    "tags": [
+      "deduction",
+      "logic",
+      "classic-crime"
+    ],
+    "isFavorite": false,
+    "createdAt": "2026-11-02T21:10:00.000Z"
+  },
+  {
+    "id": "m-105",
+    "bookTitle": "The World of Yesterday",
+    "author": "Stefan Zweig",
+    "genre": "memoir",
+    "page": 63,
+    "quote": "Before 1914 the earth had belonged to all. People went where they wished and stayed as long as they pleased.",
+    "note": "Elegiac reflection on pre-war European cosmopolitanism and the sudden collapse of stability.",
+    "tags": [
+      "history",
+      "europe",
+      "memory"
+    ],
+    "isFavorite": true,
+    "createdAt": "2026-11-09T16:30:45.000Z"
+  },
+  {
+    "id": "m-106",
+    "bookTitle": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "genre": "romance",
+    "page": 41,
+    "quote": "A whole moment of bliss! Why, isn't that enough for a whole human lifetime?",
+    "note": "The Dreamer's quiet acceptance of unrequited love during the fourth night in St. Petersburg.",
+    "tags": [
+      "solitude",
+      "idealism",
+      "st-petersburg"
+    ],
+    "isFavorite": true,
+    "createdAt": "2026-11-18T23:15:00.000Z"
+  },
+  {
+    "id": "m-107",
+    "bookTitle": "Sophie's World",
+    "author": "Jostein Gaarder",
+    "genre": "philosophy",
+    "page": 310,
+    "quote": "The only thing we require to be good philosophers is the faculty of wonder.",
+    "note": "Metafictional turning point where characters realize they exist inside someone else's consciousness.",
+    "tags": [
+      "metaphysics",
+      "curiosity",
+      "epistemology"
+    ],
+    "isFavorite": false,
+    "createdAt": "2026-11-27T11:50:20.000Z"
+  },
+  {
+    "id": "m-108",
+    "bookTitle": "The Three Coffins",
+    "author": "John Dickson Carr",
+    "genre": "mystery",
+    "page": 175,
+    "quote": "A locked-room lecture is not an excuse for implausibility; it is a fair challenge to the reader's observation.",
+    "note": "Dr. Gideon Fell breaks the fourth wall to classify every architectural trick in locked-room mysteries.",
+    "tags": [
+      "locked-room",
+      "puzzle",
+      "structure"
+    ],
+    "isFavorite": false,
+    "createdAt": "2026-12-04T15:00:10.000Z"
+  }
+]

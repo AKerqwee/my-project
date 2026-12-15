@@ -1,0 +1,11 @@
+[2026-12-14T17:01:39.838Z] GET / 200 3.08ms
+[2026-12-14T17:01:39.878Z] GET /style.css 200 1.46ms
+[2026-12-14T17:01:39.878Z] GET /app.js 200 0.81ms
+[2026-12-14T17:01:39.885Z] GET /api/marginalia 200 0.88ms
+[2026-12-14T17:01:42.499Z] GET /api/marginalia?genre=philosophy 200 0.72ms
+[2026-12-14T17:02:11.044Z] GET /api/marginalia/m-101 200 0.85ms
+[2026-12-14T17:02:59.054Z] GET / 200 0.80ms
+[2026-12-14T17:02:59.061Z] GET /style.css 200 0.59ms
+[2026-12-14T17:02:59.062Z] GET /app.js 200 0.57ms
+[2026-12-14T17:02:59.066Z] GET /api/marginalia 200 1.18ms
+[2026-12-14T17:03:03.846Z] GET /api/marginalia?genre=philosophy 200 1.26ms

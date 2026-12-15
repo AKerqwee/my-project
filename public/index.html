@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Books Marginalia — Literary Annotations Archive</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Books Marginalia</h1>
+      <p class="subtitle">Personal Archive of Underlined Passages &amp; Margin Notes</p>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <section class="panel form-panel">
+      <h2>Add New Marginalia</h2>
+
+      <div id="feedback-banner" class="feedback hidden" role="alert"></div>
+
+      <form id="marginalia-form" novalidate>
+        <div class="form-group">
+          <label for="bookTitle">Book Title *</label>
+          <input type="text" id="bookTitle" name="bookTitle" placeholder="e.g., The Brothers Karamazov" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="author">Author *</label>
+            <input type="text" id="author" name="author" placeholder="e.g., Fyodor Dostoevsky" required />
+          </div>
+
+          <div class="form-group">
+            <label for="genre">Genre *</label>
+            <select id="genre" name="genre">
+              <option value="philosophy">Philosophy</option>
+              <option value="absurdist">Absurdist</option>
+              <option value="mystery">Mystery</option>
+              <option value="memoir">Memoir</option>
+              <option value="romance">Romance</option>
+              <option value="classic">Classic</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="page">Page Number *</label>
+            <input type="number" id="page" name="page" placeholder="e.g., 128" required />
+          </div>
+
+          <div class="form-group">
+            <label for="tags">Tags (comma-separated)</label>
+            <input type="text" id="tags" name="tags" placeholder="ethics, memory, solitude" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="quote">Highlighted Quote *</label>
+          <textarea id="quote" name="quote" rows="2" placeholder="Exact passage from the text..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="note">Margin Note *</label>
+          <textarea id="note" name="note" rows="3" placeholder="Your reflection or analytical commentary..." required></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="isFavorite" name="isFavorite" />
+          <label for="isFavorite">Mark as favorite annotation</label>
+        </div>
+
+        <button type="submit" class="btn-primary">Save Annotation</button>
+      </form>
+    </section>
+
+    <section class="panel list-panel">
+      <div class="list-toolbar">
+        <div>
+          <h2>Collected Notes</h2>
+          <span id="record-count" class="count-badge">Loading...</span>
+        </div>
+
+        <div class="filter-box">
+          <label for="genre-filter">Filter by Genre:</label>
+          <select id="genre-filter">
+            <option value="">All Genres</option>
+            <option value="philosophy">Philosophy</option>
+            <option value="absurdist">Absurdist</option>
+            <option value="mystery">Mystery</option>
+            <option value="memoir">Memoir</option>
+            <option value="romance">Romance</option>
+            <option value="classic">Classic</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="marginalia-list" class="cards-container">
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
